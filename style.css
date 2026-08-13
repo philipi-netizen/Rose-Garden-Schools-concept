@@ -1647,3 +1647,18 @@ ul {
   }
 
 }
+
+.btn {
+  min-height: 48px;
+  padding: 14px 22px;
+}
+
+@media (max-width: 480px) {
+  .hero-buttons {
+    width: 100%;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+}
